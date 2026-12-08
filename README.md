@@ -1,4 +1,6 @@
-https://github.com/user-attachments/assets/0ea346d8-f194-48f2-b89f-491cea46f81c
+<p align="center">
+  <img src="./clip.webp" alt="Az1q2" width="760" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/static/v1?label=OS&message=i%20use%20arch%20btw&color=1793D1&style=for-the-badge&logo=archlinux&logoColor=white" alt="OS: i use arch btw" />
