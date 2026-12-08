@@ -1,5 +1,9 @@
+https://github.com/user-attachments/assets/0ea346d8-f194-48f2-b89f-491cea46f81c
+
 <p align="center">
-  <img src="./fastfetch.svg" alt="Az1q2 Fedora fastfetch card" />
+  <img src="https://img.shields.io/static/v1?label=OS&message=i%20use%20arch%20btw&color=1793D1&style=for-the-badge&logo=archlinux&logoColor=white" alt="OS: i use arch btw" />
+  <img src="https://img.shields.io/static/v1?label=Memory&message=360%20GiB&color=8957e5&style=for-the-badge" alt="Memory: 360 GiB" />
+  <img src="https://img.shields.io/static/v1?label=IQ&message=Memory%20%2F%2036&color=30363d&style=for-the-badge" alt="IQ: Memory / 36" />
 </p>
 
 <p align="center">
